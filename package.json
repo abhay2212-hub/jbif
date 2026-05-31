@@ -1,0 +1,9 @@
+{
+  "name": "jaibalaji-site",
+  "version": "1.0.0",
+  "description": "Jai Bala Ji Iron Fabrication website",
+  "main": "dev-server.js",
+  "scripts": {
+    "start": "node dev-server.js"
+  }
+}

@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect with Jai Bala Ji Iron Fabrication, Kanpur for expert HPL, WPC, PVC panels, and stainless steel fabrications. Call +91 91709 86878 or email us now.">
+    <meta name="keywords" content="Contact Jai Bala Ji Iron Fabrication, HPL Sheets Contact, Exterior Design Consultation ">
+    <meta name="author" content="Awaiken">
+    <!-- Page Title -->
+    <title>Contact Jai Bala Ji Iron Fabrication â€“ Exterior Designers </title>
+    <link rel="canonical" href="contact-us.php" />
+    <!-- Favicon Icon -->
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+    <!-- Google Fonts css-->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap css -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <!-- SlickNav css -->
+    <link href="css/slicknav.min.css" rel="stylesheet">
+    <!-- Swiper css -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <!-- Font Awesome icon css-->
+    <link href="css/all.min.css" rel="stylesheet" media="screen">
+    <!-- Animated css -->
+    <link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific css -->
+    <link href="css/magnific-popup.css" rel="stylesheet">
+    <!-- Main custom css -->
+    <link href="css/custom.css" rel="stylesheet" media="screen">
+    <link href="css/whatsapp.css" rel="stylesheet" media="screen">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WH8ZMJMH8M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WH8ZMJMH8M');
+</script>
+
+</head>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<body class="tt-magic-cursor">
+
+    <!-- Preloader Start -->
+    <div class="preloader" id="preloader">
+        <div class="loader">
+            <span><span></span><span></span><span></span><span></span></span>
+            <div class="base">
+                <span></span>
+                <div class="face"></div>
+            </div>
+        </div>
+        <div class="longfazers">
+            <span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('preloader').classList.add('loaded');
+            }, 800);
+        });
+    </script>
+    <!-- Preloader End -->
+
+    <div class="whatsapp-chat">
+    <a href="javascript:void(0);" id="chatOpen"> <i class="fa-brands fa-whatsapp"></i> Chat Now <span></span></a>
+</div>
+
+<div class="whatsapp-chat-details" id="chatBox">
+    <div class="top-bar">
+        <div class="logo">
+            <img src="images/favicon.png" alt="">
+            <span></span>
+        </div>
+        <div class="header-title">
+            <h5>
+                Jai Bala Ji Iron Fabrication
+            </h5>
+            <p>
+                Typically replies instantly
+            </p>
+        </div>
+        <div class="close-btn" id="chatClose">
+            <i class="fa-regular fa-circle-xmark"></i>
+        </div>
+    </div>
+
+    <div class="chat-section">
+
+        <p class="time"></p>
+
+
+
+        <div class="chat-details">
+            <div class="chat-content">
+                <p>
+                    Hi there <img src="images/hi.webp" width="32px" alt="">
+                    <br>
+                    How can we help you?
+                </p>
+            </div>
+        </div>
+
+        <!--<div class="chat-details">-->
+        <!--    <div class="chat-content">-->
+        <!--        <p>-->
+        <!--            ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã‚Â¡ **Web Design | Development | Digital Marketing**-->
+        <!--            LetÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s take your business to the next level! ÃƒÂ°Ã…Â¸Ã…Â¡Ã¢â€šÂ¬-->
+        <!--        </p>-->
+        <!--    </div>-->
+        <!--</div>-->
+
+        <div class="chat-btn">
+            <a href="https://api.whatsapp.com/send/?phone=919170986878&text." target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> Start Chat
+            </a>
+        </div>
+
+        
+
+    </div>
+</div>
+
+<script>
+    function updateTime() {
+        const timeElement = document.querySelector(".time");
+        const now = new Date();
+
+        const options = {
+            weekday: "long",
+            hour: "2-digit",
+            minute: "2-digit"
+        };
+        const formattedTime = now.toLocaleTimeString("en-US", options);
+
+        timeElement.textContent = formattedTime;
+    }
+
+    updateTime(); // Initial call
+    setInterval(updateTime, 1000); // Update every second
+</script>
+
+<script>
+    document.getElementById("chatOpen").addEventListener("click", function () {
+        const chatBox = document.getElementById("chatBox");
+        chatBox.style.display = "block";
+
+        // Hide chat elements initially
+        document.querySelectorAll(".chat-details, .chat-btn").forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(20px)";
+        });
+
+        // Show first chat message after 1s
+        setTimeout(() => {
+            document.querySelectorAll(".chat-details")[0].style.opacity = "1";
+            document.querySelectorAll(".chat-details")[0].style.transform = "translateY(0)";
+        }, 1000);
+
+        // Show second chat message after 2s
+        // setTimeout(() => {
+        //     document.querySelectorAll(".chat-details")[1].style.opacity = "1";
+        //     document.querySelectorAll(".chat-details")[1].style.transform = "translateY(0)";
+        // }, 2000);
+
+        // Show start chat button after 3s
+        setTimeout(() => {
+            document.querySelector(".chat-btn").style.opacity = "1";
+            document.querySelector(".chat-btn").style.transform = "translateY(0)";
+        }, 2000);
+    });
+
+    document.getElementById("chatClose").addEventListener("click", function () {
+        document.getElementById("chatBox").style.display = "none";
+    });
+</script>
+    <!-- Magic Cursor Start -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- Magic Cursor End -->
+
+    <!-- Header Start -->
+    <header class="main-header">
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <!-- Logo Start -->
+                    <a class="navbar-brand" href="index.php"><img src="images/logo.png" alt="Jai Bala Ji Iron Fabrication"></a>
+                    <!-- Logo End -->
+
+                    <!-- Main Menu start -->
+                    <div class="collapse navbar-collapse main-menu">
+                        <ul class="navbar-nav mr-auto" id="menu">
+
+                            <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.php">About us</a></li>
+
+                            <li class="nav-item submenu"><a class="nav-link" href="contact-us.php#">Services</a>
+                                <ul>
+                                    <li class="nav-item"><a class="nav-link" href="hpl-sheets.php">HPL Sheets</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="wpc-louvers-for-exterior-walls.php">WPC Louvers for Exterior Walls</a>
+                                    </li>
+                                    <li class="nav-item"><a class="nav-link" href="pvc-fluted-panels.php">PVC Fluted Panels</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-railing.php">Stainless Steel Railing</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-designing-gate.php">Stainless Steel Designing Gate
+                                        </a></li>
+                                    <li class="nav-item"><a class="nav-link" href="spigot-glass-handrail.php">Spigot Glass Handrail</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="cng-design-laser-cutting-sheet.php">CNG Design Laser Cutting Sheet</a>
+                                    </li>
+                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-acrylic-fancy-railing.php">Stainless Steel Acrylic Fancy
+                                            Railing</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-safety-doors.php">Stainless Steel Safety Doors</a>
+                                    </li>
+                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-with-glass-wooden-pillar-railing.php">Stainless Steel with Glass Wooden
+                                            Pillar Railing</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery </a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact-us.php">Contact Us </a></li>
+                            <li class="nav-item highlighted-menu"><a class="nav-link" href="contact-us.php">Get Quote</a></li>
+                        </ul>
+                    </div>
+                    <!-- Main Menu End -->
+
+                    <div class="navbar-toggle"></div>
+                </div>
+            </nav>
+
+            <div class="responsive-menu"></div>
+        </div>
+    </header>
+    <!-- Header End --><!-- Page Header Section Start -->
+<div class="page-header parallaxie">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <!-- Subpage Header Box Start -->
+                <div class="page-header-box">
+                    <h1 class="text-anime">Contact us</h1>
+                    <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Contact us</li>
+                        </ol>
+                    </nav>
+                </div>
+                <!-- Subpage Header Box End -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Page Header Section End -->
+
+<!-- Contact Details Section Start -->
+<div class="contact-details">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <!-- Section Title Start -->
+                <div class="section-title">
+                    <!-- <h3 class="wow fadeInUp">Contact Us</h3> -->
+                    <h2 class="text-anime">Contact Us</h2>
+                </div>
+                <!-- Section Title End -->
+            </div>
+        </div>
+
+        <div class="row">
+
+
+            <div class="col-md-4">
+                <!-- Contact Detail Item Start -->
+                <div class="contact-detail-item wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="icon-box">
+                        <img src="images/icon-contactno.svg" alt="">
+                    </div>
+
+                    <h3>Phone</h3>
+                    <p><a href="tel:9170986878">+91 91709 86878</a></p>
+                </div>
+                <!-- Contact Detail Item End -->
+            </div>
+
+            <div class="col-md-4">
+                <!-- Contact Detail Item Start -->
+                <div class="contact-detail-item wow fadeInUp" data-wow-delay="0.75s">
+                    <div class="icon-box">
+                        <img src="images/icon-email-address.svg" alt="">
+                    </div>
+
+                    <h3>Email</h3>
+                    <p> <a href="mailto:jaibalajiironfabrication@gmail.com">jaibalajiironfabrication@gmail.com</a> </p>
+                </div>
+                <!-- Contact Detail Item End -->
+            </div>
+
+            <div class="col-md-4">
+                <!-- Contact Detail Item Start -->
+                <div class="contact-detail-item wow fadeInUp" data-wow-delay="0.25s">
+                    <div class="icon-box">
+                        <img src="images/icon-address.svg" alt="">
+                    </div>
+
+                    <h3>Address</h3>
+                    <p>
+                        V 38, Panki, Kanpur, Uttar Pradesh 208020
+                    </p>
+                </div>
+                <!-- Contact Detail Item End -->
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Contact Details Section End -->
+
+<!-- Contact Form Section Start -->
+<div class="contact-inquiry-box">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <!-- Section Title Start -->
+                <div class="section-title">
+                    <!-- <h3 class="wow fadeInUp">Get in Touch</h3> -->
+                    <h2 class="text-anime">Enquiry Now</h2>
+                </div>
+                <!-- Section Title End -->
+            </div>
+        </div>
+
+        <div class="row">
+  <div class="col-lg-6">
+    <img src="images/contact.jpg" class="rounded-3" alt="">
+  </div>
+
+  <div class="col-lg-6">
+    <!-- Contact Form start -->
+    <div class="contact-form wow fadeInUp" data-wow-delay="0.75s">
+      <form id="contactForm" action="contact-us.php#" method="POST" data-toggle="validator">
+        <div class="row">
+          <!-- Name -->
+          <div class="form-group col-md-6 mb-4">
+            <input type="text" name="form_name" class="form-control" id="name" placeholder="Enter your Name" required>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group col-md-6 mb-4">
+            <input type="email" name="form_email" class="form-control" id="email" placeholder="Enter your Email" required>
+          </div>
+
+          <!-- Phone -->
+          <div class="form-group col-md-6 mb-4"> 
+            <input type="text" name="form_phone" class="form-control" id="phone" placeholder="Enter the 10 digits Phone" 
+              pattern="[0-9]{10}" maxlength="10" minlength="10" required>
+          </div>
+
+          <!-- Subject -->
+          <div class="form-group col-md-6 mb-4">
+            <input type="text" name="form_subject" class="form-control" id="subject" placeholder="Subject" required>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group col-md-12 mb-4">
+            <textarea name="form_message" class="form-control" id="msg" rows="4" placeholder="Write a Message" required></textarea>
+          </div>
+
+          <!-- Submit -->
+          <div class="col-md-12 text-center">
+            <button type="submit" class="btn btn-primary">Submit Now</button>
+            <div id="msgSubmit" class="h3 text-left hidden"></div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+                    
+                </div>
+                <!-- Contact Form end -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Contact Form Section End -->
+
+<!-- Google Map Section Start -->
+<div class="google-location-map pb-0">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <!-- Google Map Iframe Start -->
+                <div class="google-map-box wow fadeInUp" data-wow-delay="0.5s">
+
+                        <iframe src="https://maps.google.com/maps?q=Jai%20Bala%20Ji%20Iron%20Fabrication,%20V%2038,%20Panki,%20Kanpur,%20Uttar%20Pradesh%20208020&t=k&z=15&ie=UTF8&iwloc=&output=embed"  width="100%" height="350" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+                <!-- Google Map Iframe End -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Google Map Section End -->
+
+<!-- Footer Section Start -->
+<footer class="footer footer-bg">
+    <!-- Mega Footer Start -->
+    <div class="mega-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <!-- Footer About Start -->
+                    <div class="footer-about">
+                        <!-- Footer Logo Start -->
+                        <div class="footer-logo"><a href="index.php"><img src="images/logo.png" alt="Jai Bala Ji Iron Fabrication"></a></div>
+                        <!-- Footer Logo End -->
+
+                        <!-- Footer About Content Start -->
+                        <div class="footer-about-content">
+                            <p>
+                                Jai Bala Ji Iron Fabrication is a trusted company in Kanpur, specializing in stainless
+                                steel fabrication, HPL sheets, WPC panels, PVC panels, and exterior design services.
+                            </p>
+                        </div>
+                        <!-- Footer About Content End -->
+
+                        <!-- Footer Social Link Start -->
+                        <div class="footer-social-links pt-3">
+                            <ul>
+                                 <li><a href="#" target="_blank" ><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                                 <li><a href="#"><i class="fa-brands fa-x-twitter" target="_blank"></i></a></li> 
+                                <li><a href="#" target="_blank" ><i class="fa-brands fa-linkedin-in"></i></a></li>
+                           
+                            </ul>
+                        </div>
+                        <!-- Footer Social Link End -->
+                    </div>
+                    <!-- Footer About End -->
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <!-- Footer Quick Link Starts -->
+                    <div class="footer-quick-links">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="hpl-sheets.php">HPL Sheets</a></li>
+                            <li><a href="wpc-louvers-for-exterior-walls.php">WPC
+                                    Louvers for Exterior Walls</a>
+                            </li>
+                            <li><a href="pvc-fluted-panels.php">PVC Fluted Panels</a>
+                            </li>
+                            <li><a href="stainless-steel-railing.php">Stainless Steel
+                                    Railing</a></li>
+                            <li><a href="stainless-steel-designing-gate.php">Stainless
+                                    Steel Designing Gate
+                                </a></li>
+                            <li><a href="spigot-glass-handrail.php">Spigot Glass
+                                    Handrail</a></li>
+                            <li><a href="cng-design-laser-cutting-sheet.php">CNG
+                                    Design Laser Cutting Sheet</a>
+                            </li>
+                            <li><a href="stainless-steel-acrylic-fancy-railing.php">Stainless Steel Acrylic Fancy
+                                    Railing</a></li>
+                            <li><a href="stainless-steel-safety-doors.php">Stainless
+                                    Steel Safety Doors</a>
+                            </li>
+                            <li><a href="stainless-steel-with-glass-wooden-pillar-railing.php">Stainless Steel with
+                                    Glass Wooden
+                                    Pillar Railing</a></li>
+                        </ul>
+                    </div>
+                    <!-- Footer Quick Link End -->
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <!-- Footer Contact Info Start -->
+                    <div class="footer-contact-info">
+                        <h3>Contact Info</h3>
+
+                        <!-- Footer Contact Info Box Start -->
+                        <div class="footer-contact-box">
+                            <div class="footer-info-box">
+                                <div class="icon-box">
+                                    <img src="images/icon-location.svg" alt="">
+                                </div>
+
+                                <p>
+                                    V 38
+                                    Panki
+                                    Kanpur, Uttar Pradesh 208020
+                                </p>
+                            </div>
+
+                            <div class="footer-info-box">
+                                <div class="icon-box">
+                                    <img src="images/icon-phone.svg" alt="">
+                                </div>
+
+                                <p> <a href="tel:+91-9170986878" class="text-white"> +91-9170986878 </a> </p>
+                            </div>
+
+                            <div class="footer-info-box">
+                                <div class="icon-box">
+                                    <img src="images/icon-email.svg" alt="">
+                                </div>
+
+                                <p> <a href="mailto:jaibalajiironfabrication@gmail.com" class="text-white">
+                                        jaibalajiironfabrication@gmail.com </a> </p>
+                            </div>
+                        </div>
+                        <!-- Footer Contact Info Box End -->
+                    </div>
+                    <!-- Footer Contact Info End -->
+                </div>
+
+
+
+                <div class="col-lg-3 col-md-6">
+                    <!-- Footer Quick Link Starts -->
+                    <div class="footer-appointment">
+                        <h3>Location</h3>
+
+                        <div class="footer-appointment-content">
+                           <iframe src="https://maps.google.com/maps?q=Jai%20Bala%20Ji%20Iron%20Fabrication,%20V%2038,%20Panki,%20Kanpur,%20Uttar%20Pradesh%20208020&t=k&z=15&ie=UTF8&iwloc=&output=embed"   width="100%" height="200" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+                        </div>
+                    </div>
+                    <!-- Footer Quick Link End -->
+                </div>
+            </div>
+
+            <div class="row pt-5 align-items-center justify-content-center">
+                <div class="col-md-10">
+                    <!-- Footer Copyright Content Start -->
+                    <div class="footer-copyright text-center">
+                        <p class="text-white">Copyright Â© 2025 Jai Bala Ji Iron Fabrication. All rights reserved </p>
+                    </div>
+                    <!-- Footer Copyright Content End -->
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- Mega Footer End -->
+</footer>
+<!-- Footer Section End -->
+
+
+
+<!-- Jquery Library File -->
+<script src="js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap js file -->
+<script src="js/bootstrap.min.js"></script>
+<!-- Validator js file -->
+<script src="js/validator.min.js"></script>
+<!-- SlickNav js file -->
+<script src="js/jquery.slicknav.js"></script>
+<!-- Swiper js file -->
+<script src="js/swiper-bundle.min.js"></script>
+<!-- Counter js file -->
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/jquery.counterup.min.js"></script>
+<!-- Magnific js file -->
+<script src="js/jquery.magnific-popup.min.js"></script>
+<!-- SmoothScroll -->
+<script src="js/SmoothScroll.js"></script>
+<!-- Parallax js -->
+<script src="js/parallaxie.js"></script>
+<!-- MagicCursor js file -->
+<script src="js/gsap.min.js"></script>
+<script src="js/magiccursor.js"></script>
+<!-- Text Effect js file -->
+<script src="js/splitType.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<!-- Wow js file -->
+<script src="js/wow.js"></script>
+<!-- Main Custom js file -->
+<script src="js/function.js"></script>
+
+
+
+</body>
+
+</html>
