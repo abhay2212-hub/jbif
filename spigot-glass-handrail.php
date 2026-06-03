@@ -208,28 +208,13 @@
                             <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
                             <li class="nav-item"><a class="nav-link" href="about.php">About us</a></li>
 
-                            <li class="nav-item submenu"><a class="nav-link" href="spigot-glass-handrail.php#">Services</a>
-                                <ul>
-                                    <li class="nav-item"><a class="nav-link" href="hpl-sheets.php">HPL Sheets</a></li>
-                                    <li class="nav-item"><a class="nav-link" href="wpc-louvers-for-exterior-walls.php">WPC Louvers for Exterior Walls</a>
-                                    </li>
-                                    <li class="nav-item"><a class="nav-link" href="pvc-fluted-panels.php">PVC Fluted Panels</a></li>
-                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-railing.php">Stainless Steel Railing</a></li>
-                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-designing-gate.php">Stainless Steel Designing Gate
-                                        </a></li>
-                                    <li class="nav-item"><a class="nav-link" href="spigot-glass-handrail.php">Spigot Glass Handrail</a></li>
-                                    <li class="nav-item"><a class="nav-link" href="cng-design-laser-cutting-sheet.php">CNG Design Laser Cutting Sheet</a>
-                                    </li>
-                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-acrylic-fancy-railing.php">Stainless Steel Acrylic Fancy
-                                            Railing</a></li>
-                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-safety-doors.php">Stainless Steel Safety Doors</a>
-                                    </li>
-                                    <li class="nav-item"><a class="nav-link" href="stainless-steel-with-glass-wooden-pillar-railing.php">Stainless Steel with Glass Wooden
-                                            Pillar Railing</a></li>
-                                </ul>
-                            </li>
+                            
 
-                            <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery </a></li>
+                            <li class="nav-item"><a class="nav-link" href="projects.php">Projects</a></li>
+
+                            
+
+                            
                             <li class="nav-item"><a class="nav-link" href="contact-us.php">Contact Us </a></li>
                             <li class="nav-item highlighted-menu"><a class="nav-link" href="contact-us.php">Get Quote</a></li>
                         </ul>
@@ -628,7 +613,7 @@
     <div class="mega-footer">
         <div class="container">
             <div class="row">
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-4 col-md-6">
                     <!-- Footer About Start -->
                     <div class="footer-about">
                         <!-- Footer Logo Start -->
@@ -644,56 +629,14 @@
                         </div>
                         <!-- Footer About Content End -->
 
-                        <!-- Footer Social Link Start -->
-                        <div class="footer-social-links pt-3">
-                            <ul>
-                                 <li><a href="#" target="_blank" ><i class="fa-brands fa-facebook-f"></i></a></li>
-                                <li><a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
-                                 <li><a href="#"><i class="fa-brands fa-x-twitter" target="_blank"></i></a></li> 
-                                <li><a href="#" target="_blank" ><i class="fa-brands fa-linkedin-in"></i></a></li>
-                           
-                            </ul>
-                        </div>
-                        <!-- Footer Social Link End -->
+                        
                     </div>
                     <!-- Footer About End -->
                 </div>
 
-                <div class="col-lg-3 col-md-6">
-                    <!-- Footer Quick Link Starts -->
-                    <div class="footer-quick-links">
-                        <h3>Services</h3>
-                        <ul>
-                            <li><a href="hpl-sheets.php">HPL Sheets</a></li>
-                            <li><a href="wpc-louvers-for-exterior-walls.php">WPC
-                                    Louvers for Exterior Walls</a>
-                            </li>
-                            <li><a href="pvc-fluted-panels.php">PVC Fluted Panels</a>
-                            </li>
-                            <li><a href="stainless-steel-railing.php">Stainless Steel
-                                    Railing</a></li>
-                            <li><a href="stainless-steel-designing-gate.php">Stainless
-                                    Steel Designing Gate
-                                </a></li>
-                            <li><a href="spigot-glass-handrail.php">Spigot Glass
-                                    Handrail</a></li>
-                            <li><a href="cng-design-laser-cutting-sheet.php">CNG
-                                    Design Laser Cutting Sheet</a>
-                            </li>
-                            <li><a href="stainless-steel-acrylic-fancy-railing.php">Stainless Steel Acrylic Fancy
-                                    Railing</a></li>
-                            <li><a href="stainless-steel-safety-doors.php">Stainless
-                                    Steel Safety Doors</a>
-                            </li>
-                            <li><a href="stainless-steel-with-glass-wooden-pillar-railing.php">Stainless Steel with
-                                    Glass Wooden
-                                    Pillar Railing</a></li>
-                        </ul>
-                    </div>
-                    <!-- Footer Quick Link End -->
-                </div>
+                
 
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-4 col-md-6">
                     <!-- Footer Contact Info Start -->
                     <div class="footer-contact-info">
                         <h3>Contact Info</h3>
@@ -736,7 +679,7 @@
 
 
 
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-4 col-md-6">
                     <!-- Footer Quick Link Starts -->
                     <div class="footer-appointment">
                         <h3>Location</h3>
