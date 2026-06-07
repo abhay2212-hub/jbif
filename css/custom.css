@@ -1945,7 +1945,7 @@ footer.footer {
 
 .page-header {
 	padding: 100px 0 80px;
-	background: url(../images/hero.jpg) no-repeat center center;
+	background: url(../images/as/1.png) no-repeat center center;
 	background-size: cover;
 	position: relative;
 	/* margin: 0 40px; */
@@ -4059,7 +4059,7 @@ footer.footer {
 }
 
 .bg-image {
-	background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/bg.jpg);
+	background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/as/1.png);
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-position: center;
@@ -4074,7 +4074,7 @@ footer.footer-bg {
 }
 
 .cta-bg {
-	background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/bg.jpg);
+	background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/as/3.png);
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-position: center;

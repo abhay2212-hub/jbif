@@ -11,30 +11,30 @@
     <meta name="author" content="Awaiken">
     <!-- Page Title -->
     <title>Our Projects - Jai Bala Ji Iron Fabrication</title>
-    <link rel="canonical" href="projects.php" />
+    <link rel="canonical" href="https://jaibalajiironfabrication.com/projects" />
     <!-- Favicon Icon -->
-    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.png">
     <!-- Google Fonts css-->
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <!-- Bootstrap css -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
     <!-- SlickNav css -->
-    <link href="css/slicknav.min.css" rel="stylesheet">
+    <link href="/css/slicknav.min.css" rel="stylesheet">
     <!-- Swiper css -->
-    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="/css/swiper-bundle.min.css">
     <!-- Font Awesome icon css-->
-    <link href="css/all.min.css" rel="stylesheet" media="screen">
+    <link href="/css/all.min.css" rel="stylesheet" media="screen">
     <!-- Animated css -->
-    <link href="css/animate.css" rel="stylesheet">
+    <link href="/css/animate.css" rel="stylesheet">
     <!-- Magnific css -->
-    <link href="css/magnific-popup.css" rel="stylesheet">
+    <link href="/css/magnific-popup.css" rel="stylesheet">
     <!-- Main custom css -->
-    <link href="css/custom.css" rel="stylesheet" media="screen">
-    <link href="css/whatsapp.css" rel="stylesheet" media="screen">
+    <link href="/css/custom.css" rel="stylesheet" media="screen">
+    <link href="/css/whatsapp.css" rel="stylesheet" media="screen">
     <!-- Projects Page css -->
-    <link href="css/projects.css" rel="stylesheet" media="screen">
+    <link href="/css/projects.css" rel="stylesheet" media="screen">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WH8ZMJMH8M"></script>
@@ -80,7 +80,7 @@
     <div class="whatsapp-chat-details" id="chatBox">
         <div class="top-bar">
             <div class="logo">
-                <img src="images/favicon.png" alt="">
+                <img src="/images/favicon.png" alt="">
                 <span></span>
             </div>
             <div class="header-title">
@@ -97,7 +97,7 @@
             <div class="chat-details">
                 <div class="chat-content">
                     <p>
-                        Hi there <img src="images/hi.webp" width="32px" alt="">
+                        Hi there <img src="/images/hi.webp" width="32px" alt="">
                         <br>
                         How can we help you?
                     </p>
@@ -159,24 +159,25 @@
     </div>
     <!-- Magic Cursor End -->
 
-    <!-- Header Start -->
+                    <!-- Header Start -->
     <header class="main-header">
         <div class="header-sticky">
             <nav class="navbar navbar-expand-lg">
                 <div class="container">
                     <!-- Logo Start -->
-                    <a class="navbar-brand" href="index.php"><img src="images/logo.png" alt="Jai Bala Ji Iron Fabrication"></a>
+                    <a class="navbar-brand" href="/"><img src="/images/logo.png" alt="Jai Bala Ji Iron Fabrication"></a>
                     <!-- Logo End -->
 
                     <!-- Main Menu start -->
                     <div class="collapse navbar-collapse main-menu">
                         <ul class="navbar-nav mr-auto" id="menu">
-                            <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="about.php">About us</a></li>
-                            <li class="nav-item"><a class="nav-link active" href="projects.php">Projects</a></li>
-                            
-                            <li class="nav-item"><a class="nav-link" href="contact-us.php">Contact Us </a></li>
-                            <li class="nav-item highlighted-menu"><a class="nav-link" href="contact-us.php">Get Quote</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/about">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/services">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/projects">Projects</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/blog">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/contact">Contact Us</a></li>
+                            <li class="nav-item highlighted-menu"><a class="nav-link" href="/contact">Get Quote</a></li>
                         </ul>
                     </div>
                     <!-- Main Menu End -->
@@ -184,6 +185,7 @@
                     <div class="navbar-toggle"></div>
                 </div>
             </nav>
+
             <div class="responsive-menu"></div>
         </div>
     </header>
@@ -199,7 +201,7 @@
                         <h1 class="text-anime">Our Projects</h1>
                         <nav class="wow fadeInUp" data-wow-delay="0.25s">
                             <ol class="breadcrumb">
-                                <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+                                <li class="breadcrumb-item"><a href="/">Home</a></li>
                                 <li class="breadcrumb-item active" aria-current="page">Projects</li>
                             </ol>
                         </nav>
@@ -231,7 +233,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.44 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.44 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #1</h3>
@@ -246,7 +248,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.44.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.44.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #2</h3>
@@ -261,7 +263,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.48.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.48.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #3</h3>
@@ -276,7 +278,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.50 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.50 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #4</h3>
@@ -291,7 +293,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.50 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.50 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #5</h3>
@@ -306,7 +308,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.50.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.50.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #6</h3>
@@ -321,7 +323,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.51 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.51 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #7</h3>
@@ -336,7 +338,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.51.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.51.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #8</h3>
@@ -351,7 +353,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.52 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.52 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #9</h3>
@@ -366,7 +368,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.52.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.52.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #10</h3>
@@ -381,7 +383,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.53.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.53.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #11</h3>
@@ -396,7 +398,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.54 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.54 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #12</h3>
@@ -411,7 +413,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.54 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.54 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #13</h3>
@@ -426,7 +428,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.54.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.54.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #14</h3>
@@ -441,7 +443,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.55 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.55 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #15</h3>
@@ -456,7 +458,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.55 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.55 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #16</h3>
@@ -471,7 +473,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.55.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.55.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #17</h3>
@@ -486,7 +488,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.56 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.56 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #18</h3>
@@ -501,7 +503,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.56 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.56 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #19</h3>
@@ -516,7 +518,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.56.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.56.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #20</h3>
@@ -531,7 +533,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.57 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.57 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #21</h3>
@@ -546,7 +548,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.57.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.57.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #22</h3>
@@ -561,7 +563,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.09.59.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.09.59.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #23</h3>
@@ -576,7 +578,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.00 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.00 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #24</h3>
@@ -591,7 +593,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.00.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.00.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #25</h3>
@@ -606,7 +608,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.01 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.01 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #26</h3>
@@ -621,7 +623,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.01.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.01.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #27</h3>
@@ -636,7 +638,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.02 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.02 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #28</h3>
@@ -651,7 +653,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.02.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.02.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #29</h3>
@@ -666,7 +668,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.03 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.03 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #30</h3>
@@ -681,7 +683,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.03.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.03.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #31</h3>
@@ -696,7 +698,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.06 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.06 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #32</h3>
@@ -711,7 +713,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.06 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.06 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #33</h3>
@@ -726,7 +728,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.06.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.06.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #34</h3>
@@ -741,7 +743,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.07 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.07 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #35</h3>
@@ -756,7 +758,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.07 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.07 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #36</h3>
@@ -771,7 +773,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.07 (3).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.07 (3).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #37</h3>
@@ -786,7 +788,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.07.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.07.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #38</h3>
@@ -801,7 +803,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.08 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.08 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #39</h3>
@@ -816,7 +818,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.08 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.08 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #40</h3>
@@ -831,7 +833,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.08.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.08.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #41</h3>
@@ -846,7 +848,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.09 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.09 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #42</h3>
@@ -861,7 +863,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.09.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.09.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #43</h3>
@@ -876,7 +878,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.10 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.10 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #44</h3>
@@ -891,7 +893,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.10.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.10.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #45</h3>
@@ -906,7 +908,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.12 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.12 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #46</h3>
@@ -921,7 +923,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.12 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.12 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #47</h3>
@@ -936,7 +938,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.12 (3).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.12 (3).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #48</h3>
@@ -951,7 +953,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.12.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.12.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #49</h3>
@@ -966,7 +968,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.13 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.13 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #50</h3>
@@ -981,7 +983,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.13 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.13 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #51</h3>
@@ -996,7 +998,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.13.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.13.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #52</h3>
@@ -1011,7 +1013,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.14 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.14 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #53</h3>
@@ -1026,7 +1028,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.2s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.14.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.14.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #54</h3>
@@ -1041,7 +1043,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.3s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.15 (1).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.15 (1).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #55</h3>
@@ -1056,7 +1058,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.4s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.15 (2).jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.15 (2).jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #56</h3>
@@ -1071,7 +1073,7 @@
                 <div class="col-lg-3 col-md-6 col-sm-6 project-card-wrapper">
                     <div class="project-card wow fadeInUp" data-wow-delay="0.1s">
                         <div class="project-image-wrapper">
-                            <img src="im/WhatsApp Image 2026-06-02 at 16.10.15.jpeg" alt="Custom Design">
+                            <img src="/im/WhatsApp Image 2026-06-02 at 16.10.15.jpeg" alt="Custom Design">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Custom Design #57</h3>
@@ -1088,122 +1090,146 @@
     <!-- Projects Section End -->
 
     <!-- Footer Section Start -->
-    <footer class="footer footer-bg">
-        <!-- Mega Footer Start -->
-        <div class="mega-footer">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-4 col-md-6">
+<footer class="footer footer-bg">
+    <!-- Mega Footer Start -->
+    <div class="mega-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
                     <!-- Footer About Start -->
-                        <div class="footer-about">
-                            <!-- Footer Logo Start -->
-                            <div class="footer-logo"><a href="index.php"><img src="images/logo.png" alt="Jai Bala Ji Iron Fabrication"></a></div>
-                            <!-- Footer Logo End -->
+                    <div class="footer-about">
+                        <!-- Footer Logo Start -->
+                        <div class="footer-logo"><a href="/"><img src="/images/logo.png" alt="Jai Bala Ji Iron Fabrication - Steel Fabricator in Kanpur"></a></div>
+                        <!-- Footer Logo End -->
 
-                            <!-- Footer About Content Start -->
-                            <div class="footer-about-content">
-                                <p>
-                                    Jai Bala Ji Iron Fabrication is a trusted company in Kanpur, specializing in stainless
-                                    steel fabrication, HPL sheets, WPC panels, PVC panels, and exterior design services.
+                        <!-- Footer About Content Start -->
+                        <div class="footer-about-content">
+                            <p>
+                                Jai Bala Ji Iron Fabrication is the leading steel fabrication company in Kanpur, specializing in industrial fabrication, structural steel work, stainless steel railings, custom gates, HPL cladding, and architectural metal designs.
+                            </p>
+                        </div>
+                        <!-- Footer About Content End -->
+                    </div>
+                    <!-- Footer About End -->
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <!-- Footer Services Start -->
+                    <div class="footer-services">
+                        <h3 class="text-white mb-3" style="font-size: 18px;">Our Services</h3>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="/services/steel-fabrication-kanpur" class="text-white-50 text-decoration-none">Steel Fabrication in Kanpur</a></li>
+                            <li><a href="/services/structural-steel-fabrication" class="text-white-50 text-decoration-none">Structural Steel Fabrication</a></li>
+                            <li><a href="/services/industrial-fabrication" class="text-white-50 text-decoration-none">Industrial Fabrication Services</a></li>
+                            <li><a href="/services/stainless-steel-fabrication" class="text-white-50 text-decoration-none">Stainless Steel Fabrication</a></li>
+                            <li><a href="/services" class="text-white-50 text-decoration-none">View All Fabrication Services</a></li>
+                        </ul>
+                    </div>
+                    <!-- Footer Services End -->
+                </div>
+
+
+                <div class="col-lg-4 col-md-6">
+                    <!-- Footer Contact Info Start -->
+                    <div class="footer-contact-info">
+                        <h3 class="text-white mb-3" style="font-size: 18px;">Contact Info</h3>
+
+                        <!-- Footer Contact Info Box Start -->
+                        <div class="footer-contact-box">
+                            <div class="footer-info-box d-flex align-items-start mb-2">
+                                <div class="icon-box me-2" style="margin-top: 4px;">
+                                    <img src="/images/icon-location.svg" alt="Location" width="16">
+                                </div>
+                                <p class="text-white mb-0">
+                                    V 38, Panki, Kanpur, Uttar Pradesh 208020
                                 </p>
                             </div>
-                            <!-- Footer About Content End -->
 
-                            
-                        </div>
-                        <!-- Footer About End -->
-                    </div>
-
-                    
-
-                    <div class="col-lg-4 col-md-6">
-                    <!-- Footer Contact Info Start -->
-                        <div class="footer-contact-info">
-                            <h3>Contact Info</h3>
-                            <!-- Footer Contact Info Box Start -->
-                            <div class="footer-contact-box">
-                                <div class="footer-info-box">
-                                    <div class="icon-box">
-                                        <img src="images/icon-location.svg" alt="">
-                                    </div>
-                                    <p>V 38 Panki Kanpur, Uttar Pradesh 208020</p>
+                            <div class="footer-info-box d-flex align-items-start mb-2">
+                                <div class="icon-box me-2" style="margin-top: 4px;">
+                                    <img src="/images/icon-phone.svg" alt="Phone" width="16">
                                 </div>
-
-                                <div class="footer-info-box">
-                                    <div class="icon-box">
-                                        <img src="images/icon-phone.svg" alt="">
-                                    </div>
-                                    <p> <a href="tel:+91-9170986878" class="text-white"> +91-9170986878 </a> </p>
-                                </div>
-
-                                <div class="footer-info-box">
-                                    <div class="icon-box">
-                                        <img src="images/icon-email.svg" alt="">
-                                    </div>
-                                    <p> <a href="mailto:jaibalajiironfabrication@gmail.com" class="text-white"> jaibalajiironfabrication@gmail.com </a> </p>
-                                </div>
+                                <p class="mb-0"> <a href="tel:+919170986878" class="text-white text-decoration-none">+91-9170986878</a> </p>
                             </div>
-                            <!-- Footer Contact Info Box End -->
-                        </div>
-                        <!-- Footer Contact Info End -->
-                    </div>
 
-                    <div class="col-lg-4 col-md-6">
-                    <!-- Footer Quick Link Starts -->
-                    <div class="footer-appointment">
-                            <h3>Location</h3>
-                            <div class="footer-appointment-content">
-                               <iframe src="https://maps.google.com/maps?q=Jai%20Bala%20Ji%20Iron%20Fabrication,%20V%2038,%20Panki,%20Kanpur,%20Uttar%20Pradesh%20208020&t=k&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="200" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <div class="footer-info-box d-flex align-items-start mb-2">
+                                <div class="icon-box me-2" style="margin-top: 4px;">
+                                    <img src="/images/icon-email.svg" alt="Email" width="16">
+                                </div>
+                                <p class="mb-0"> <a href="mailto:jaibalajiironfabrication@gmail.com" class="text-white text-decoration-none">jaibalajiironfabrication@gmail.com</a> </p>
                             </div>
                         </div>
-                        <!-- Footer Quick Link End -->
+                        <!-- Footer Contact Info Box End -->
                     </div>
-                </div>
-
-                <div class="row pt-5 align-items-center justify-content-center">
-                    <div class="col-md-10">
-                        <!-- Footer Copyright Content Start -->
-                        <div class="footer-copyright text-center">
-                            <p class="text-white">Copyright &copy; 2025 Jai Bala Ji Iron Fabrication. All rights reserved </p>
-                        </div>
-                        <!-- Footer Copyright Content End -->
-                    </div>
+                    <!-- Footer Contact Info End -->
                 </div>
             </div>
+
+            <!-- Google Map Embed & Footer Links -->
+            <div class="row mt-4 align-items-center">
+                <div class="col-lg-6 mb-3 mb-lg-0">
+                    <h3 class="text-white mb-2" style="font-size: 18px;">Our Location in Kanpur</h3>
+                    <iframe src="https://maps.google.com/maps?q=Jai%20Bala%20Ji%20Iron%20Fabrication,%20V%2038,%20Panki,%20Kanpur,%20Uttar%20Pradesh%20208020&t=k&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="150" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="text-white mb-2" style="font-size: 18px;">Quick Links</h3>
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="/" class="text-white text-decoration-none">Home</a> &bull; </li>
+                        <li class="list-inline-item"><a href="/about" class="text-white text-decoration-none">About Us</a> &bull; </li>
+                        <li class="list-inline-item"><a href="/services" class="text-white text-decoration-none">Services</a> &bull; </li>
+                        <li class="list-inline-item"><a href="/gallery" class="text-white text-decoration-none">Gallery</a> &bull; </li>
+                        <li class="list-inline-item"><a href="/projects" class="text-white text-decoration-none">Projects</a> &bull; </li>
+                        <li class="list-inline-item"><a href="/blog" class="text-white text-decoration-none">Blog</a> &bull; </li>
+                        <li class="list-inline-item"><a href="/contact" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row pt-4 align-items-center justify-content-center border-top border-secondary mt-3">
+                <div class="col-md-10">
+                    <!-- Footer Copyright Content Start -->
+                    <div class="footer-copyright text-center">
+                        <p class="text-white-50 mb-0">Copyright &copy; 2026 Jai Bala Ji Iron Fabrication. All rights reserved. | Best Steel Fabricator in Kanpur</p>
+                    </div>
+                    <!-- Footer Copyright Content End -->
+                </div>
+            </div>
+
         </div>
-        <!-- Mega Footer End -->
-    </footer>
-    <!-- Footer Section End -->
+    </div>
+    <!-- Mega Footer End -->
+</footer>
+<!-- Footer Section End -->
 
     <!-- Jquery Library File -->
-    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="/js/jquery-3.7.1.min.js"></script>
     <!-- Bootstrap js file -->
-    <script src="js/bootstrap.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
     <!-- Validator js file -->
-    <script src="js/validator.min.js"></script>
+    <script src="/js/validator.min.js"></script>
     <!-- SlickNav js file -->
-    <script src="js/jquery.slicknav.js"></script>
+    <script src="/js/jquery.slicknav.js"></script>
     <!-- Swiper js file -->
-    <script src="js/swiper-bundle.min.js"></script>
+    <script src="/js/swiper-bundle.min.js"></script>
     <!-- Counter js file -->
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.counterup.min.js"></script>
+    <script src="/js/jquery.waypoints.min.js"></script>
+    <script src="/js/jquery.counterup.min.js"></script>
     <!-- Magnific js file -->
-    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="/js/jquery.magnific-popup.min.js"></script>
     <!-- SmoothScroll -->
-    <script src="js/SmoothScroll.js"></script>
+    <script src="/js/SmoothScroll.js"></script>
     <!-- Parallax js -->
-    <script src="js/parallaxie.js"></script>
+    <script src="/js/parallaxie.js"></script>
     <!-- MagicCursor js file -->
-    <script src="js/gsap.min.js"></script>
-    <script src="js/magiccursor.js"></script>
+    <script src="/js/gsap.min.js"></script>
+    <script src="/js/magiccursor.js"></script>
     <!-- Text Effect js file -->
-    <script src="js/splitType.js"></script>
-    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="/js/splitType.js"></script>
+    <script src="/js/ScrollTrigger.min.js"></script>
     <!-- Wow js file -->
-    <script src="js/wow.js"></script>
+    <script src="/js/wow.js"></script>
     <!-- Main Custom js file -->
-    <script src="js/function.js"></script>
+    <script src="/js/function.js"></script>
 
 
 
